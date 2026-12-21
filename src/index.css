@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #f7f4ed;
+    --surface-card: #fcfbf7;
+    --ink-forest: #243329;
+    --accent-sage: #5c705f;
+    --accent-gold: #c2a56b;
+  }
+
+  body {
+    background-color: var(--bg-cream);
+    color: var(--ink-forest);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    margin: 0;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
